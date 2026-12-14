@@ -33,8 +33,8 @@ f_aprox = @(E) surrogateMSE(E, xL, xU, coef);
 x0 = [11500; 5750; 30000];
 
 % Defina as restrições
-g = @(x) [xmin(:) - x(:);   	  % xmin - x <= 0
-          x(:) - xmax(:)];   		% x - xmax <= 0
+g = @(x) [xmin(:) - x(:);   	          % xmin - x <= 0
+          x(:) - xmax(:)];   	          % x - xmax <= 0
 
 h = @(x) [];
 
