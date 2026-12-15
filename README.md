@@ -20,7 +20,8 @@ xL = [10000; 5000; 25000];
 xU = [30000; 15000; 35000];
 groupid = [1; 2; 3];
 
-% Defina a função objetivo (Apenas pra demonstração pois este código chama uma função sob direitos autorais)
+% Defina a função objetivo (Apenas pra demonstração pois este código chama uma função
+% sob direitos autorais)
 f = @(E)objetivoMSE(E,eps_exp,sigma_exp,strain,groupid);
 
 % Carregue os dados da função aproximada
